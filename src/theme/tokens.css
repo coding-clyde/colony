@@ -1,0 +1,90 @@
+/* Colony Theme Tokens */
+/* Dark theme (default) */
+:root {
+  --bg: #17120e;
+  --bg-deep: #100c09;
+  --surface: #211913;
+  --surface-raised: #2b2118;
+  --surface-hover: #34281d;
+  --border: #3d2f22;
+  --border-strong: #5a4633;
+  --text: #f4e9d8;
+  --text-muted: #c4b29a;
+  --text-faint: #8f7d68;
+  --amber: #e9a23b;
+  --amber-strong: #f6c46a;
+  --amber-soft: rgba(233,162,59,.14);
+  --green: #8fb37a;
+  --red: #e08a78;
+  --focus: #f6c46a;
+}
+
+/* Light theme */
+[data-theme="light"] {
+  --bg: #f5ecdd;
+  --bg-deep: #ece0cc;
+  --surface: #fffaf1;
+  --surface-raised: #f8efdf;
+  --surface-hover: #f0e3cf;
+  --border: #d9c6ac;
+  --border-strong: #bda588;
+  --text: #2a1f16;
+  --text-muted: #6b5a48;
+  --text-faint: #8a7660;
+  --amber: #a86412;
+  --amber-strong: #8a5310;
+  --green: #3f6b3a;
+  --red: #a33b2c;
+  --focus: #8a5310;
+}
+
+/* Typography */
+:root {
+  --font-display: 'Fraunces Variable', system, -apple-system, sans-serif;
+  --font-ui: 'Instrument Sans Variable', system, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono Variable', 'SFMono-Regular', Consolas, monospace;
+}
+
+/* Spacing base */
+:root {
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+}
+
+/* Radii */
+:root {
+  --radius-sm: 8px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-xxl: 32px;
+}
+
+/* Shadows */
+:root {
+  --shadow-panel: 0 1px 0 rgba(255,255,255,.03) inset, 0 12px 32px rgba(0,0,0,.32);
+  --shadow-dropdown: 0 4px 12px rgba(0,0,0,.24);
+}
+
+/* Transitions */
+:root {
+  --duration-micro: 120ms;
+  --duration-panel: 180ms;
+  --duration-dialog: 240ms;
+  --easing: cubic-bezier(.22,1,.36,1);
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
