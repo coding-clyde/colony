@@ -1,0 +1,19 @@
+{
+  "0": "react",
+  "1": "components/index.ts",
+  "2": "package.json",
+  "3": "compilerOptions",
+  "4": "tauri.conf.json",
+  "5": "useToast.ts",
+  "6": "commands.rs",
+  "7": "store/index.ts",
+  "8": "compilerOptions",
+  "9": "scripts",
+  "10": "default.json",
+  "11": "Tauri + React + Typescript",
+  "12": "build.rs",
+  "13": "lib.rs",
+  "14": "main.rs",
+  "15": "colony-app",
+  "16": "vite-env.d.ts"
+}

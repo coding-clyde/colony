@@ -1,0 +1,11 @@
+{
+  "id": "route-invoices",
+  "name": "Invoices",
+  "desc": "Move invoice PDFs into the archive folder",
+  "icon": "receipt",
+  "node": null,
+  "globs": ["*.pdf", "INV-*.pdf"],
+  "settleMs": 2000,
+  "createdAt": "2026-12-06T00:00:00+00:00",
+  "updatedAt": "2026-12-06T00:00:00+00:00"
+}

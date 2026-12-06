@@ -1,0 +1,2906 @@
+{
+  "nodes": [
+    {
+      "id": "g0",
+      "type": "group",
+      "label": "Community 0",
+      "x": 0,
+      "y": 0,
+      "width": 1320,
+      "height": 620,
+      "color": "1"
+    },
+    {
+      "id": "n_ref_fontsource_variable_fraunces",
+      "type": "file",
+      "file": "@fontsource-variablefraunces.md",
+      "x": 20,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_fontsource_variable_fraunces",
+      "type": "file",
+      "file": "@fontsource-variablefraunces@5.3.0.md",
+      "x": 220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_fontsource_variable_instrument_sans",
+      "type": "file",
+      "file": "@fontsource-variableinstrument-sans.md",
+      "x": 420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_fontsource_variable_instrument_sans",
+      "type": "file",
+      "file": "@fontsource-variableinstrument-sans@5.3.0.md",
+      "x": 620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_fontsource_variable_jetbrains_mono",
+      "type": "file",
+      "file": "@fontsource-variablejetbrains-mono.md",
+      "x": 820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_fontsource_variable_jetbrains_mono",
+      "type": "file",
+      "file": "@fontsource-variablejetbrains-mono@5.3.0.md",
+      "x": 1020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tauri_apps_api",
+      "type": "file",
+      "file": "@tauri-appsapi.md",
+      "x": 20,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tauri_apps_api",
+      "type": "file",
+      "file": "@tauri-appsapi@2.md",
+      "x": 220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api_types_apiresponse",
+      "type": "file",
+      "file": "ApiResponse.md",
+      "x": 420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app_app",
+      "type": "file",
+      "file": "App().md",
+      "x": 620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_app",
+      "type": "file",
+      "file": "App.tsx.md",
+      "x": 820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api_types_appinfo",
+      "type": "file",
+      "file": "AppInfo.md",
+      "x": 1020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api_types_colonyerror",
+      "type": "file",
+      "file": "ColonyError.md",
+      "x": 20,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_dialog_dialog",
+      "type": "file",
+      "file": "Dialog().md",
+      "x": 220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_dialog",
+      "type": "file",
+      "file": "Dialog.tsx.md",
+      "x": 420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_dialog_dialogprops",
+      "type": "file",
+      "file": "DialogProps.md",
+      "x": 620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api_api",
+      "type": "file",
+      "file": "api.md",
+      "x": 820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api",
+      "type": "file",
+      "file": "api.ts.md",
+      "x": 1020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies",
+      "type": "file",
+      "file": "dependencies.md",
+      "x": 20,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_main",
+      "type": "file",
+      "file": "main.tsx.md",
+      "x": 220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react",
+      "type": "file",
+      "file": "react.md",
+      "x": 420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_react_dom",
+      "type": "file",
+      "file": "react-dom.md",
+      "x": 620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react_dom",
+      "type": "file",
+      "file": "react-dom@19.1.0.md",
+      "x": 820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_react",
+      "type": "file",
+      "file": "react@19.1.0.md",
+      "x": 1020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_theme_global",
+      "type": "file",
+      "file": "src_theme_global.md",
+      "x": 20,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_api_types",
+      "type": "file",
+      "file": "types.ts.md",
+      "x": 220,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g1",
+      "type": "group",
+      "label": "Community 1",
+      "x": 1400,
+      "y": 0,
+      "width": 1100,
+      "height": 620,
+      "color": "2"
+    },
+    {
+      "id": "n_src_components_appshell_appshell",
+      "type": "file",
+      "file": "AppShell().md",
+      "x": 1420,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_appshell",
+      "type": "file",
+      "file": "AppShell.tsx.md",
+      "x": 1620,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_badge_badge",
+      "type": "file",
+      "file": "Badge().md",
+      "x": 1820,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_badge",
+      "type": "file",
+      "file": "Badge.tsx.md",
+      "x": 2020,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_badge_badgeprops",
+      "type": "file",
+      "file": "BadgeProps.md",
+      "x": 2220,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_button_button",
+      "type": "file",
+      "file": "Button().md",
+      "x": 1420,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_button",
+      "type": "file",
+      "file": "Button.tsx.md",
+      "x": 1620,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_button_buttonprops",
+      "type": "file",
+      "file": "ButtonProps.md",
+      "x": 1820,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "type": "file",
+      "file": "CanvasPlaceholder().md",
+      "x": 2020,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_canvasplaceholder",
+      "type": "file",
+      "file": "CanvasPlaceholder.tsx.md",
+      "x": 2220,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_colonymark_colonymark",
+      "type": "file",
+      "file": "ColonyMark().md",
+      "x": 1420,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_colonymark",
+      "type": "file",
+      "file": "ColonyMark.tsx.md",
+      "x": 1620,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_field_field",
+      "type": "file",
+      "file": "Field().md",
+      "x": 1820,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_field",
+      "type": "file",
+      "file": "Field.tsx.md",
+      "x": 2020,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_field_fieldprops",
+      "type": "file",
+      "file": "FieldProps.md",
+      "x": 2220,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_inspector_inspector",
+      "type": "file",
+      "file": "Inspector().md",
+      "x": 1420,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_inspector",
+      "type": "file",
+      "file": "Inspector.tsx.md",
+      "x": 1620,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_sidebar_sidebar",
+      "type": "file",
+      "file": "Sidebar().md",
+      "x": 1820,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_sidebar",
+      "type": "file",
+      "file": "Sidebar.tsx.md",
+      "x": 2020,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_topbar_topbar",
+      "type": "file",
+      "file": "TopBar().md",
+      "x": 2220,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_topbar",
+      "type": "file",
+      "file": "TopBar.tsx.md",
+      "x": 1420,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_index",
+      "type": "file",
+      "file": "componentsindex.ts.md",
+      "x": 1620,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_useappstore",
+      "type": "file",
+      "file": "useAppStore().md",
+      "x": 1820,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g2",
+      "type": "group",
+      "label": "Community 2",
+      "x": 2580,
+      "y": 0,
+      "width": 1100,
+      "height": 620,
+      "color": "3"
+    },
+    {
+      "id": "n_ref_tauri_apps_cli",
+      "type": "file",
+      "file": "@tauri-appscli.md",
+      "x": 2600,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_tauri_apps_cli",
+      "type": "file",
+      "file": "@tauri-appscli@2.md",
+      "x": 2800,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_tauri_apps_plugin_opener",
+      "type": "file",
+      "file": "@tauri-appsplugin-opener.md",
+      "x": 3000,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_dependencies_tauri_apps_plugin_opener",
+      "type": "file",
+      "file": "@tauri-appsplugin-opener@2.md",
+      "x": 3200,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_react",
+      "type": "file",
+      "file": "@typesreact.md",
+      "x": 3400,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom.md",
+      "x": 2600,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react_dom",
+      "type": "file",
+      "file": "@typesreact-dom@19.1.6.md",
+      "x": 2800,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_types_react",
+      "type": "file",
+      "file": "@typesreact@19.1.8.md",
+      "x": 3000,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_vitejs_plugin_react",
+      "type": "file",
+      "file": "@vitejsplugin-react.md",
+      "x": 3200,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_vitejs_plugin_react",
+      "type": "file",
+      "file": "@vitejsplugin-react@6.0.2.md",
+      "x": 3400,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies",
+      "type": "file",
+      "file": "devDependencies.md",
+      "x": 2600,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_name",
+      "type": "file",
+      "file": "name.md",
+      "x": 2800,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package",
+      "type": "file",
+      "file": "package.json.md",
+      "x": 3000,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_private",
+      "type": "file",
+      "file": "private.md",
+      "x": 3200,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_node_process",
+      "type": "file",
+      "file": "ref_node_process.md",
+      "x": 3400,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_type",
+      "type": "file",
+      "file": "type.md",
+      "x": 2600,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_typescript",
+      "type": "file",
+      "file": "typescript.md",
+      "x": 2800,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_typescript",
+      "type": "file",
+      "file": "typescript@~6.0.3.md",
+      "x": 3000,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_version",
+      "type": "file",
+      "file": "version.md",
+      "x": 3200,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_ref_vite",
+      "type": "file",
+      "file": "vite.md",
+      "x": 3400,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_vite_config",
+      "type": "file",
+      "file": "vite.config.ts.md",
+      "x": 2600,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_devdependencies_vite",
+      "type": "file",
+      "file": "vite@8.0.16.md",
+      "x": 2800,
+      "y": 400,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g3",
+      "type": "group",
+      "label": "Community 3",
+      "x": 3760,
+      "y": 0,
+      "width": 1100,
+      "height": 520,
+      "color": "4"
+    },
+    {
+      "id": "n_tsconfig_compileroptions_allowimportingtsextensions",
+      "type": "file",
+      "file": "allowImportingTsExtensions.md",
+      "x": 3780,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions",
+      "type": "file",
+      "file": "compilerOptions.md",
+      "x": 3980,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_include",
+      "type": "file",
+      "file": "include.md",
+      "x": 4180,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_isolatedmodules",
+      "type": "file",
+      "file": "isolatedModules.md",
+      "x": 4380,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_jsx",
+      "type": "file",
+      "file": "jsx.md",
+      "x": 4580,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_lib",
+      "type": "file",
+      "file": "lib.md",
+      "x": 3780,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_module",
+      "type": "file",
+      "file": "module.md",
+      "x": 3980,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution.md",
+      "x": 4180,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_noemit",
+      "type": "file",
+      "file": "noEmit.md",
+      "x": 4380,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_nofallthroughcasesinswitch",
+      "type": "file",
+      "file": "noFallthroughCasesInSwitch.md",
+      "x": 4580,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_nounusedlocals",
+      "type": "file",
+      "file": "noUnusedLocals.md",
+      "x": 3780,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_nounusedparameters",
+      "type": "file",
+      "file": "noUnusedParameters.md",
+      "x": 3980,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_paths",
+      "type": "file",
+      "file": "paths.md",
+      "x": 4180,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_references",
+      "type": "file",
+      "file": "references.md",
+      "x": 4380,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_resolvejsonmodule",
+      "type": "file",
+      "file": "resolveJsonModule.md",
+      "x": 4580,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck.md",
+      "x": 3780,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_strict",
+      "type": "file",
+      "file": "strict.md",
+      "x": 3980,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_target",
+      "type": "file",
+      "file": "target.md",
+      "x": 4180,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig",
+      "type": "file",
+      "file": "tsconfig.json.md",
+      "x": 4380,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_compileroptions_usedefineforclassfields",
+      "type": "file",
+      "file": "useDefineForClassFields.md",
+      "x": 4580,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g4",
+      "type": "group",
+      "label": "Community 4",
+      "x": 4940,
+      "y": 0,
+      "width": 1100,
+      "height": 520,
+      "color": "5"
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_schema",
+      "type": "file",
+      "file": "$schema_1.md",
+      "x": 4960,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_bundle_active",
+      "type": "file",
+      "file": "active.md",
+      "x": 5160,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_app",
+      "type": "file",
+      "file": "app.md",
+      "x": 5360,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_build_beforebuildcommand",
+      "type": "file",
+      "file": "beforeBuildCommand.md",
+      "x": 5560,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_build_beforedevcommand",
+      "type": "file",
+      "file": "beforeDevCommand.md",
+      "x": 5760,
+      "y": 80,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_build",
+      "type": "file",
+      "file": "build.md",
+      "x": 4960,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_bundle",
+      "type": "file",
+      "file": "bundle.md",
+      "x": 5160,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_security_csp",
+      "type": "file",
+      "file": "csp.md",
+      "x": 5360,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_build_devurl",
+      "type": "file",
+      "file": "devUrl.md",
+      "x": 5560,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_build_frontenddist",
+      "type": "file",
+      "file": "frontendDist.md",
+      "x": 5760,
+      "y": 160,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_bundle_icon",
+      "type": "file",
+      "file": "icon.md",
+      "x": 4960,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_identifier",
+      "type": "file",
+      "file": "identifier_1.md",
+      "x": 5160,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_productname",
+      "type": "file",
+      "file": "productName.md",
+      "x": 5360,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_app_security",
+      "type": "file",
+      "file": "security.md",
+      "x": 5560,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_bundle_targets",
+      "type": "file",
+      "file": "targets.md",
+      "x": 5760,
+      "y": 240,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf",
+      "type": "file",
+      "file": "tauri.conf.json.md",
+      "x": 4960,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_version",
+      "type": "file",
+      "file": "version_1.md",
+      "x": 5160,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_tauri_conf_app_windows",
+      "type": "file",
+      "file": "windows_1.md",
+      "x": 5360,
+      "y": 320,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g5",
+      "type": "group",
+      "label": "Community 5",
+      "x": 0,
+      "y": 700,
+      "width": 880,
+      "height": 420,
+      "color": "6"
+    },
+    {
+      "id": "n_src_components_toast_toast",
+      "type": "file",
+      "file": "Toast().md",
+      "x": 20,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_components_toast",
+      "type": "file",
+      "file": "Toast.tsx.md",
+      "x": 220,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_toastmessage",
+      "type": "file",
+      "file": "ToastMessage.md",
+      "x": 420,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_emit",
+      "type": "file",
+      "file": "emit().md",
+      "x": 620,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_getsnapshot",
+      "type": "file",
+      "file": "getSnapshot().md",
+      "x": 20,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_gettoastbordercolor",
+      "type": "file",
+      "file": "getToastBorderColor().md",
+      "x": 220,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_listeners",
+      "type": "file",
+      "file": "listeners.md",
+      "x": 420,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_subscribe",
+      "type": "file",
+      "file": "subscribe().md",
+      "x": 620,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_toasts",
+      "type": "file",
+      "file": "toasts.md",
+      "x": 20,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast_usetoast",
+      "type": "file",
+      "file": "useToast().md",
+      "x": 220,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_hooks_usetoast",
+      "type": "file",
+      "file": "useToast.ts.md",
+      "x": 420,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g6",
+      "type": "group",
+      "label": "Community 6",
+      "x": 1400,
+      "y": 700,
+      "width": 660,
+      "height": 420,
+      "color": "1"
+    },
+    {
+      "id": "n_apphandle",
+      "type": "file",
+      "file": "AppHandle.md",
+      "x": 1420,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_commands_appinfo",
+      "type": "file",
+      "file": "AppInfo_1.md",
+      "x": 1620,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_error_colonyerror",
+      "type": "file",
+      "file": "ColonyError_1.md",
+      "x": 1820,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_error_colonyresult",
+      "type": "file",
+      "file": "ColonyResult.md",
+      "x": 1420,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_value",
+      "type": "file",
+      "file": "Value.md",
+      "x": 1620,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_commands_app_info",
+      "type": "file",
+      "file": "app_info().md",
+      "x": 1820,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_commands",
+      "type": "file",
+      "file": "commands.rs.md",
+      "x": 1420,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_error",
+      "type": "file",
+      "file": "error.rs.md",
+      "x": 1620,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_commands_ping",
+      "type": "file",
+      "file": "ping().md",
+      "x": 1820,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g7",
+      "type": "group",
+      "label": "Community 7",
+      "x": 2580,
+      "y": 700,
+      "width": 660,
+      "height": 420,
+      "color": "2"
+    },
+    {
+      "id": "n_src_store_index_appapp",
+      "type": "file",
+      "file": "AppApp.md",
+      "x": 2600,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_appstate",
+      "type": "file",
+      "file": "AppState.md",
+      "x": 2800,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_getsnapshot",
+      "type": "file",
+      "file": "getSnapshot()_1.md",
+      "x": 3000,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_initialapps",
+      "type": "file",
+      "file": "initialApps.md",
+      "x": 2600,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_listeners",
+      "type": "file",
+      "file": "listeners_1.md",
+      "x": 2800,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_setstate",
+      "type": "file",
+      "file": "setState().md",
+      "x": 3000,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_state",
+      "type": "file",
+      "file": "state.md",
+      "x": 2600,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index",
+      "type": "file",
+      "file": "storeindex.ts.md",
+      "x": 2800,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_store_index_subscribe",
+      "type": "file",
+      "file": "subscribe()_1.md",
+      "x": 3000,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g8",
+      "type": "group",
+      "label": "Community 8",
+      "x": 3760,
+      "y": 700,
+      "width": 660,
+      "height": 420,
+      "color": "3"
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions_allowsyntheticdefaultimports",
+      "type": "file",
+      "file": "allowSyntheticDefaultImports.md",
+      "x": 3780,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions",
+      "type": "file",
+      "file": "compilerOptions_1.md",
+      "x": 3980,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions_composite",
+      "type": "file",
+      "file": "composite.md",
+      "x": 4180,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_include",
+      "type": "file",
+      "file": "include_1.md",
+      "x": 3780,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions_module",
+      "type": "file",
+      "file": "module_1.md",
+      "x": 3980,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions_moduleresolution",
+      "type": "file",
+      "file": "moduleResolution_1.md",
+      "x": 4180,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node_compileroptions_skiplibcheck",
+      "type": "file",
+      "file": "skipLibCheck_1.md",
+      "x": 3780,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_tsconfig_node",
+      "type": "file",
+      "file": "tsconfig.node.json.md",
+      "x": 3980,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g9",
+      "type": "group",
+      "label": "Community 9",
+      "x": 4940,
+      "y": 700,
+      "width": 660,
+      "height": 420,
+      "color": "4"
+    },
+    {
+      "id": "n_package_scripts_build",
+      "type": "file",
+      "file": "build_1.md",
+      "x": 4960,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_check",
+      "type": "file",
+      "file": "check.md",
+      "x": 5160,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_dev",
+      "type": "file",
+      "file": "dev.md",
+      "x": 5360,
+      "y": 780,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_preview",
+      "type": "file",
+      "file": "preview.md",
+      "x": 4960,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts",
+      "type": "file",
+      "file": "scripts.md",
+      "x": 5160,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_tauri",
+      "type": "file",
+      "file": "tauri.md",
+      "x": 5360,
+      "y": 860,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_package_scripts_typecheck",
+      "type": "file",
+      "file": "typecheck.md",
+      "x": 4960,
+      "y": 940,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g10",
+      "type": "group",
+      "label": "Community 10",
+      "x": 0,
+      "y": 1200,
+      "width": 660,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_src_tauri_capabilities_default_schema",
+      "type": "file",
+      "file": "$schema.md",
+      "x": 20,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_capabilities_default",
+      "type": "file",
+      "file": "default.json.md",
+      "x": 220,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_capabilities_default_description",
+      "type": "file",
+      "file": "description.md",
+      "x": 420,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_capabilities_default_identifier",
+      "type": "file",
+      "file": "identifier.md",
+      "x": 20,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_capabilities_default_permissions",
+      "type": "file",
+      "file": "permissions.md",
+      "x": 220,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_capabilities_default_windows",
+      "type": "file",
+      "file": "windows.md",
+      "x": 420,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g11",
+      "type": "group",
+      "label": "Community 11",
+      "x": 1400,
+      "y": 1200,
+      "width": 600,
+      "height": 400,
+      "color": "6"
+    },
+    {
+      "id": "n_readme",
+      "type": "file",
+      "file": "README.md",
+      "x": 1420,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_recommended_ide_setup",
+      "type": "file",
+      "file": "Recommended IDE Setup.md",
+      "x": 1620,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_readme_tauri_react_typescript",
+      "type": "file",
+      "file": "Tauri + React + Typescript.md",
+      "x": 1420,
+      "y": 1360,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g12",
+      "type": "group",
+      "label": "Community 12",
+      "x": 2580,
+      "y": 1200,
+      "width": 600,
+      "height": 400,
+      "color": "1"
+    },
+    {
+      "id": "n_src_tauri_build",
+      "type": "file",
+      "file": "build.rs.md",
+      "x": 2600,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_build_main",
+      "type": "file",
+      "file": "main().md",
+      "x": 2800,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g13",
+      "type": "group",
+      "label": "Community 13",
+      "x": 3760,
+      "y": 1200,
+      "width": 600,
+      "height": 400,
+      "color": "2"
+    },
+    {
+      "id": "n_src_tauri_src_lib",
+      "type": "file",
+      "file": "lib.rs.md",
+      "x": 3780,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_lib_run",
+      "type": "file",
+      "file": "run().md",
+      "x": 3980,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g14",
+      "type": "group",
+      "label": "Community 14",
+      "x": 4940,
+      "y": 1200,
+      "width": 600,
+      "height": 400,
+      "color": "3"
+    },
+    {
+      "id": "n_src_tauri_src_main_main",
+      "type": "file",
+      "file": "main()_1.md",
+      "x": 4960,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "n_src_tauri_src_main",
+      "type": "file",
+      "file": "main.rs.md",
+      "x": 5160,
+      "y": 1280,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g15",
+      "type": "group",
+      "label": "Community 15",
+      "x": 0,
+      "y": 1680,
+      "width": 600,
+      "height": 400,
+      "color": "4"
+    },
+    {
+      "id": "n_pkg_colony_app",
+      "type": "file",
+      "file": "colony-app.md",
+      "x": 20,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    },
+    {
+      "id": "g16",
+      "type": "group",
+      "label": "Community 16",
+      "x": 1400,
+      "y": 1680,
+      "width": 600,
+      "height": 400,
+      "color": "5"
+    },
+    {
+      "id": "n_src_vite_env_d",
+      "type": "file",
+      "file": "vite-env.d.ts.md",
+      "x": 1420,
+      "y": 1760,
+      "width": 180,
+      "height": 60
+    }
+  ],
+  "edges": [
+    {
+      "id": "e_src_components_dialog_src_components_dialog_dialogprops",
+      "fromNode": "n_src_components_dialog",
+      "toNode": "n_src_components_dialog_dialogprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_field_src_components_field_fieldprops",
+      "fromNode": "n_src_components_field",
+      "toNode": "n_src_components_field_fieldprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_types_src_api_types_apiresponse",
+      "fromNode": "n_src_api_types",
+      "toNode": "n_src_api_types_apiresponse",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_src_api_types_appinfo",
+      "fromNode": "n_src_api",
+      "toNode": "n_src_api_types_appinfo",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_types_src_api_types_appinfo",
+      "fromNode": "n_src_api_types",
+      "toNode": "n_src_api_types_appinfo",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_types_src_api_types_colonyerror",
+      "fromNode": "n_src_api_types",
+      "toNode": "n_src_api_types_colonyerror",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_badge_src_components_badge_badgeprops",
+      "fromNode": "n_src_components_badge",
+      "toNode": "n_src_components_badge_badgeprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_button_src_components_button_buttonprops",
+      "fromNode": "n_src_components_button",
+      "toNode": "n_src_components_button_buttonprops",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_toastmessage",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_toastmessage",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_appapp",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_appapp",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_appstate",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_appstate",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_app_src_components_appshell_appshell",
+      "fromNode": "n_src_app_app",
+      "toNode": "n_src_components_appshell_appshell",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_app_src_store_index_useappstore",
+      "fromNode": "n_src_app_app",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_src_app_app",
+      "fromNode": "n_src_main",
+      "toNode": "n_src_app_app",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_app_app",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_app_app",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_dialog_dialog",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_dialog_dialog",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_dialog_src_components_dialog_dialog",
+      "fromNode": "n_src_components_dialog",
+      "toNode": "n_src_components_dialog_dialog",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_store_index_useappstore",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_components_sidebar_sidebar",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_components_sidebar_sidebar",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_components_topbar_topbar",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_components_topbar_topbar",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_components_canvasplaceholder_canvasplaceholder",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_components_inspector_inspector",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_components_inspector_inspector",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_appshell_src_components_toast_toast",
+      "fromNode": "n_src_components_appshell_appshell",
+      "toNode": "n_src_components_toast_toast",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_components_appshell_appshell",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_components_appshell_appshell",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_appshell_appshell",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_appshell_appshell",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_appshell_appshell",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_appshell_appshell",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_sidebar_src_components_badge_badge",
+      "fromNode": "n_src_components_sidebar_sidebar",
+      "toNode": "n_src_components_badge_badge",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_components_badge_badge",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_components_badge_badge",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_badge_badge",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_badge_badge",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_badge_src_components_badge_badge",
+      "fromNode": "n_src_components_badge",
+      "toNode": "n_src_components_badge_badge",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_canvasplaceholder_src_components_button_button",
+      "fromNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "toNode": "n_src_components_button_button",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_inspector_src_components_button_button",
+      "fromNode": "n_src_components_inspector_inspector",
+      "toNode": "n_src_components_button_button",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_sidebar_src_components_button_button",
+      "fromNode": "n_src_components_sidebar_sidebar",
+      "toNode": "n_src_components_button_button",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_topbar_src_components_button_button",
+      "fromNode": "n_src_components_topbar_topbar",
+      "toNode": "n_src_components_button_button",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_src_components_button_button",
+      "fromNode": "n_src_components_canvasplaceholder",
+      "toNode": "n_src_components_button_button",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_components_button_button",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_components_button_button",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_components_button_button",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_components_button_button",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_src_components_button_button",
+      "fromNode": "n_src_components_topbar",
+      "toNode": "n_src_components_button_button",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_button_button",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_button_button",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_button_src_components_button_button",
+      "fromNode": "n_src_components_button",
+      "toNode": "n_src_components_button_button",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_canvasplaceholder_src_hooks_usetoast_usetoast",
+      "fromNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "toNode": "n_src_hooks_usetoast_usetoast",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_canvasplaceholder_canvasplaceholder",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_canvasplaceholder_canvasplaceholder",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_src_components_canvasplaceholder_canvasplaceholder",
+      "fromNode": "n_src_components_canvasplaceholder",
+      "toNode": "n_src_components_canvasplaceholder_canvasplaceholder",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_colonymark_colonymark",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_colonymark_colonymark",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_colonymark_src_components_colonymark_colonymark",
+      "fromNode": "n_src_components_colonymark",
+      "toNode": "n_src_components_colonymark_colonymark",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_inspector_src_components_field_field",
+      "fromNode": "n_src_components_inspector_inspector",
+      "toNode": "n_src_components_field_field",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_components_field_field",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_components_field_field",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_field_field",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_field_field",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_field_src_components_field_field",
+      "fromNode": "n_src_components_field",
+      "toNode": "n_src_components_field_field",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_inspector_src_store_index_useappstore",
+      "fromNode": "n_src_components_inspector_inspector",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_inspector_inspector",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_inspector_inspector",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_inspector_inspector",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_inspector_inspector",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_components_inspector_inspector",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_components_inspector_inspector",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_sidebar_src_store_index_useappstore",
+      "fromNode": "n_src_components_sidebar_sidebar",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_sidebar_sidebar",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_sidebar_sidebar",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_sidebar_sidebar",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_sidebar_sidebar",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_components_sidebar_sidebar",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_components_sidebar_sidebar",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_topbar_src_store_index_useappstore",
+      "fromNode": "n_src_components_topbar_topbar",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_topbar_topbar",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_topbar_topbar",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_topbar_topbar",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_topbar_topbar",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_src_components_topbar_topbar",
+      "fromNode": "n_src_components_topbar",
+      "toNode": "n_src_components_topbar_topbar",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_store_index_useappstore",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_store_index_useappstore",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_store_index_useappstore",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_store_index_useappstore",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_src_store_index_useappstore",
+      "fromNode": "n_src_components_topbar",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_useappstore",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_useappstore",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_useappstore_src_store_index_getsnapshot",
+      "fromNode": "n_src_store_index_useappstore",
+      "toNode": "n_src_store_index_getsnapshot",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_src_store_index_useappstore_src_store_index_subscribe",
+      "fromNode": "n_src_store_index_useappstore",
+      "toNode": "n_src_store_index_subscribe",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_src_components_toast_toast_src_hooks_usetoast_gettoastbordercolor",
+      "fromNode": "n_src_components_toast_toast",
+      "toNode": "n_src_hooks_usetoast_gettoastbordercolor",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_toast_toast_src_hooks_usetoast_usetoast",
+      "fromNode": "n_src_components_toast_toast",
+      "toNode": "n_src_hooks_usetoast_usetoast",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_toast_toast",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_toast_toast",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_toast_toast",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_toast_toast",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_toast_src_components_toast_toast",
+      "fromNode": "n_src_components_toast",
+      "toNode": "n_src_components_toast_toast",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_usetoast_src_hooks_usetoast_emit",
+      "fromNode": "n_src_hooks_usetoast_usetoast",
+      "toNode": "n_src_hooks_usetoast_emit",
+      "label": "calls [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_emit",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_emit",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_getsnapshot",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_getsnapshot",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_usetoast_src_hooks_usetoast_getsnapshot",
+      "fromNode": "n_src_hooks_usetoast_usetoast",
+      "toNode": "n_src_hooks_usetoast_getsnapshot",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_src_components_toast_src_hooks_usetoast_gettoastbordercolor",
+      "fromNode": "n_src_components_toast",
+      "toNode": "n_src_hooks_usetoast_gettoastbordercolor",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_gettoastbordercolor",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_gettoastbordercolor",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_subscribe",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_subscribe",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_usetoast_src_hooks_usetoast_subscribe",
+      "fromNode": "n_src_hooks_usetoast_usetoast",
+      "toNode": "n_src_hooks_usetoast_subscribe",
+      "label": "indirect_call [INFERRED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_src_hooks_usetoast_usetoast",
+      "fromNode": "n_src_components_canvasplaceholder",
+      "toNode": "n_src_hooks_usetoast_usetoast",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_toast_src_hooks_usetoast_usetoast",
+      "fromNode": "n_src_components_toast",
+      "toNode": "n_src_hooks_usetoast_usetoast",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_src_hooks_usetoast_usetoast",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_src_hooks_usetoast_usetoast",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_getsnapshot",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_getsnapshot",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_setstate",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_setstate",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_src_store_index_subscribe",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_src_store_index_subscribe",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_commands_app_info_src_tauri_src_commands_appinfo",
+      "fromNode": "n_src_tauri_src_commands_app_info",
+      "toNode": "n_src_tauri_src_commands_appinfo",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_commands_src_tauri_src_commands_appinfo",
+      "fromNode": "n_src_tauri_src_commands",
+      "toNode": "n_src_tauri_src_commands_appinfo",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_error_colonyerror_value",
+      "fromNode": "n_src_tauri_src_error_colonyerror",
+      "toNode": "n_value",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_error_src_tauri_src_error_colonyerror",
+      "fromNode": "n_src_tauri_src_error",
+      "toNode": "n_src_tauri_src_error_colonyerror",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_commands_src_tauri_src_error_colonyresult",
+      "fromNode": "n_src_tauri_src_commands",
+      "toNode": "n_src_tauri_src_error_colonyresult",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_commands_app_info_src_tauri_src_error_colonyresult",
+      "fromNode": "n_src_tauri_src_commands_app_info",
+      "toNode": "n_src_tauri_src_error_colonyresult",
+      "label": "references [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_error_src_tauri_src_error_colonyresult",
+      "fromNode": "n_src_tauri_src_error",
+      "toNode": "n_src_tauri_src_error_colonyresult",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_dependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_dependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_fontsource_variable_fraunces",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_fontsource_variable_fraunces",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_fontsource_variable_instrument_sans",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_fontsource_variable_instrument_sans",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_fontsource_variable_jetbrains_mono",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_fontsource_variable_jetbrains_mono",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_tauri_apps_api",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_tauri_apps_api",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_tauri_apps_plugin_opener",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_tauri_apps_plugin_opener",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_package_dependencies_react_dom",
+      "fromNode": "n_package_dependencies",
+      "toNode": "n_package_dependencies_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_fontsource_variable_fraunces_ref_fontsource_variable_fraunces",
+      "fromNode": "n_package_dependencies_fontsource_variable_fraunces",
+      "toNode": "n_ref_fontsource_variable_fraunces",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_fontsource_variable_instrument_sans_ref_fontsource_variable_instrument_sans",
+      "fromNode": "n_package_dependencies_fontsource_variable_instrument_sans",
+      "toNode": "n_ref_fontsource_variable_instrument_sans",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_fontsource_variable_jetbrains_mono_ref_fontsource_variable_jetbrains_mono",
+      "fromNode": "n_package_dependencies_fontsource_variable_jetbrains_mono",
+      "toNode": "n_ref_fontsource_variable_jetbrains_mono",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_ref_react",
+      "fromNode": "n_package_dependencies_react",
+      "toNode": "n_ref_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_react_dom_ref_react_dom",
+      "fromNode": "n_package_dependencies_react_dom",
+      "toNode": "n_ref_react_dom",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_tauri_apps_api_ref_tauri_apps_api",
+      "fromNode": "n_package_dependencies_tauri_apps_api",
+      "toNode": "n_ref_tauri_apps_api",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_ref_tauri_apps_api",
+      "fromNode": "n_src_api",
+      "toNode": "n_ref_tauri_apps_api",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_src_api_types",
+      "fromNode": "n_src_api",
+      "toNode": "n_src_api_types",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_api",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_api",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_api_src_api_api",
+      "fromNode": "n_src_api",
+      "toNode": "n_src_api_api",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_api_api",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_api_api",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_ref_react",
+      "fromNode": "n_src_app",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_store_index",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_store_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_app_src_components_appshell",
+      "fromNode": "n_src_app",
+      "toNode": "n_src_components_appshell",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_src_app",
+      "fromNode": "n_src_main",
+      "toNode": "n_src_app",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_dialog",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_dialog",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_dialog_ref_react",
+      "fromNode": "n_src_components_dialog",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_react",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_react_dom",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_react_dom",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_fontsource_variable_fraunces",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_fontsource_variable_fraunces",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_fontsource_variable_instrument_sans",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_fontsource_variable_instrument_sans",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_ref_fontsource_variable_jetbrains_mono",
+      "fromNode": "n_src_main",
+      "toNode": "n_ref_fontsource_variable_jetbrains_mono",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_main_src_theme_global",
+      "fromNode": "n_src_main",
+      "toNode": "n_src_theme_global",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_fontsource_variable_fraunces",
+      "fromNode": "n_package",
+      "toNode": "n_ref_fontsource_variable_fraunces",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_fontsource_variable_instrument_sans",
+      "fromNode": "n_package",
+      "toNode": "n_ref_fontsource_variable_instrument_sans",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_fontsource_variable_jetbrains_mono",
+      "fromNode": "n_package",
+      "toNode": "n_ref_fontsource_variable_jetbrains_mono",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_badge_ref_react",
+      "fromNode": "n_src_components_badge",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_button_ref_react",
+      "fromNode": "n_src_components_button",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_field_ref_react",
+      "fromNode": "n_src_components_field",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_hooks_usetoast_ref_react",
+      "fromNode": "n_src_hooks_usetoast",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_store_index_ref_react",
+      "fromNode": "n_src_store_index",
+      "toNode": "n_ref_react",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_react_dom",
+      "fromNode": "n_package",
+      "toNode": "n_ref_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tauri_apps_api",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tauri_apps_api",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_appshell",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_appshell",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_store_index",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_store_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_topbar",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_topbar",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_sidebar",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_sidebar",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_inspector",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_inspector",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_toast",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_toast",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_appshell_src_components_canvasplaceholder",
+      "fromNode": "n_src_components_appshell",
+      "toNode": "n_src_components_canvasplaceholder",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_badge",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_badge",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_components_badge",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_components_badge",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_button",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_button",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_src_components_button",
+      "fromNode": "n_src_components_canvasplaceholder",
+      "toNode": "n_src_components_button",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_components_button",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_components_button",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_components_button",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_components_button",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_src_components_button",
+      "fromNode": "n_src_components_topbar",
+      "toNode": "n_src_components_button",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_canvasplaceholder",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_canvasplaceholder",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_canvasplaceholder_src_hooks_usetoast",
+      "fromNode": "n_src_components_canvasplaceholder",
+      "toNode": "n_src_hooks_usetoast",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_colonymark",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_colonymark",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_field",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_field",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_components_field",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_components_field",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_inspector",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_inspector",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_toast",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_toast",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_sidebar",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_sidebar",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_index_src_components_topbar",
+      "fromNode": "n_src_components_index",
+      "toNode": "n_src_components_topbar",
+      "label": "re_exports [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_inspector_src_store_index",
+      "fromNode": "n_src_components_inspector",
+      "toNode": "n_src_store_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_sidebar_src_store_index",
+      "fromNode": "n_src_components_sidebar",
+      "toNode": "n_src_store_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_components_topbar_src_store_index",
+      "fromNode": "n_src_components_topbar",
+      "toNode": "n_src_store_index",
+      "label": "imports_from [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_capabilities_default_src_tauri_capabilities_default_schema",
+      "fromNode": "n_src_tauri_capabilities_default",
+      "toNode": "n_src_tauri_capabilities_default_schema",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_capabilities_default_src_tauri_capabilities_default_identifier",
+      "fromNode": "n_src_tauri_capabilities_default",
+      "toNode": "n_src_tauri_capabilities_default_identifier",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_capabilities_default_src_tauri_capabilities_default_description",
+      "fromNode": "n_src_tauri_capabilities_default",
+      "toNode": "n_src_tauri_capabilities_default_description",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_capabilities_default_src_tauri_capabilities_default_windows",
+      "fromNode": "n_src_tauri_capabilities_default",
+      "toNode": "n_src_tauri_capabilities_default_windows",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_capabilities_default_src_tauri_capabilities_default_permissions",
+      "fromNode": "n_src_tauri_capabilities_default",
+      "toNode": "n_src_tauri_capabilities_default_permissions",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_readme_readme_tauri_react_typescript",
+      "fromNode": "n_readme",
+      "toNode": "n_readme_tauri_react_typescript",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_readme_tauri_react_typescript_readme_recommended_ide_setup",
+      "fromNode": "n_readme_tauri_react_typescript",
+      "toNode": "n_readme_recommended_ide_setup",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_build_src_tauri_build_main",
+      "fromNode": "n_src_tauri_build",
+      "toNode": "n_src_tauri_build_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_lib_src_tauri_src_lib_run",
+      "fromNode": "n_src_tauri_src_lib",
+      "toNode": "n_src_tauri_src_lib_run",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_src_tauri_src_main_src_tauri_src_main_main",
+      "fromNode": "n_src_tauri_src_main",
+      "toNode": "n_src_tauri_src_main_main",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tauri_apps_plugin_opener",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tauri_apps_plugin_opener",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_tauri_apps_cli",
+      "fromNode": "n_package",
+      "toNode": "n_ref_tauri_apps_cli",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_types_react_dom",
+      "fromNode": "n_package",
+      "toNode": "n_ref_types_react_dom",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_vitejs_plugin_react",
+      "fromNode": "n_package",
+      "toNode": "n_ref_vitejs_plugin_react",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_typescript",
+      "fromNode": "n_package",
+      "toNode": "n_ref_typescript",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_ref_vite",
+      "fromNode": "n_package",
+      "toNode": "n_ref_vite",
+      "label": "imports [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_name",
+      "fromNode": "n_package",
+      "toNode": "n_package_name",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_devdependencies",
+      "fromNode": "n_package",
+      "toNode": "n_package_devdependencies",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_private",
+      "fromNode": "n_package",
+      "toNode": "n_package_private",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_version",
+      "fromNode": "n_package",
+      "toNode": "n_package_version",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_type",
+      "fromNode": "n_package",
+      "toNode": "n_package_type",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_package_scripts",
+      "fromNode": "n_package",
+      "toNode": "n_package_scripts",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_dependencies_tauri_apps_plugin_opener_ref_tauri_apps_plugin_opener",
+      "fromNode": "n_package_dependencies_tauri_apps_plugin_opener",
+      "toNode": "n_ref_tauri_apps_plugin_opener",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_tauri_apps_cli",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_tauri_apps_cli",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_types_react_dom",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_types_react_dom",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_vitejs_plugin_react",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_vitejs_plugin_react",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_typescript",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_typescript",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_package_devdependencies_vite",
+      "fromNode": "n_package_devdependencies",
+      "toNode": "n_package_devdependencies_vite",
+      "label": "contains [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_tauri_apps_cli_ref_tauri_apps_cli",
+      "fromNode": "n_package_devdependencies_tauri_apps_cli",
+      "toNode": "n_ref_tauri_apps_cli",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_ref_types_react",
+      "fromNode": "n_package_devdependencies_types_react",
+      "toNode": "n_ref_types_react",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_types_react_dom_ref_types_react_dom",
+      "fromNode": "n_package_devdependencies_types_react_dom",
+      "toNode": "n_ref_types_react_dom",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_typescript_ref_typescript",
+      "fromNode": "n_package_devdependencies_typescript",
+      "toNode": "n_ref_typescript",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_vite_ref_vite",
+      "fromNode": "n_package_devdependencies_vite",
+      "toNode": "n_ref_vite",
+      "label": "declares [EXTRACTED]"
+    },
+    {
+      "id": "e_package_devdependencies_vitejs_plugin_react_ref_vitejs_plugin_react",
+      "fromNode": "n_package_devdependencies_vitejs_plugin_react",
+      "toNode": "n_ref_vitejs_plugin_react",
+      "label": "declares [EXTRACTED]"
+    }
+  ]
+}
