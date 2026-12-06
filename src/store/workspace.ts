@@ -35,6 +35,20 @@ interface WorkspaceState {
   reorderRoutes: (order: string[]) => Promise<void>;
 }
 
+const emptyWorkspace: Workspace = {
+  schemaVersion: 1,
+  watchPosts: [],
+  routes: [],
+  settings: {
+    theme: "system",
+    animations: true,
+    keepRunningInTray: true,
+    startMinimized: false,
+    defaultSettleMs: 2000,
+    journalPageSize: 100,
+  },
+};
+
 function errorMessage(error: unknown): string {
   if (typeof error === "string") return error;
   if (error && typeof error === "object" && "message" in error) {
@@ -54,7 +68,12 @@ export const useWorkspaceStore = create<WorkspaceState>((set, get) => ({
       const workspace = await api.loadWorkspace();
       set({ workspace, loading: false });
     } catch (error) {
-      set({ loading: false, error: errorMessage(error) });
+      // Sin backend (por ejemplo, `vite` en navegador) mantenemos la app usable.
+      set({
+        workspace: get().workspace ?? emptyWorkspace,
+        loading: false,
+        error: errorMessage(error),
+      });
     }
   },
 

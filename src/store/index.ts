@@ -16,12 +16,14 @@ export interface AppState {
   isSettingsOpen: boolean;
   isAboutOpen: boolean;
   isInspectorOpen: boolean;
+  selectedRouteId: string | null;
   toggleTheme: () => void;
   setApps: (apps: AppApp[]) => void;
   setActiveApp: (id: string) => void;
   setSettingsOpen: (value?: boolean) => void;
   setAboutOpen: (value?: boolean) => void;
   setInspectorOpen: (value?: boolean) => void;
+  setSelectedRoute: (id: string | null) => void;
 }
 
 const initialApps: AppApp[] = [{ id: "proj-1", name: "Route Project", isActive: true }];
@@ -33,6 +35,7 @@ let state: AppState = {
   isSettingsOpen: false,
   isAboutOpen: false,
   isInspectorOpen: true,
+  selectedRouteId: null,
   toggleTheme: () => setState({ theme: state.theme === "dark" ? "light" : "dark" }),
   setApps: (apps) => setState({ apps }),
   setActiveApp: (id) =>
@@ -43,6 +46,7 @@ let state: AppState = {
   setSettingsOpen: (value) => setState({ isSettingsOpen: value ?? !state.isSettingsOpen }),
   setAboutOpen: (value) => setState({ isAboutOpen: value ?? !state.isAboutOpen }),
   setInspectorOpen: (value) => setState({ isInspectorOpen: value ?? !state.isInspectorOpen }),
+  setSelectedRoute: (id) => setState({ selectedRouteId: id, isInspectorOpen: id !== null }),
 };
 
 const listeners = new Set<() => void>();

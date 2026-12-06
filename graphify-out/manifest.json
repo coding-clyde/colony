@@ -6,15 +6,15 @@
     "semantic_hash": ""
   },
   "package.json": {
-    "mtime": 1796506188.1216893,
-    "seen": 1796546383.1438801,
-    "ast_hash": "3e2a4fc11c06e749b16466a3d0be4813",
+    "mtime": 1796547021.4602418,
+    "seen": 1796556215.4947586,
+    "ast_hash": "744c1156af9a8123f86b84689321ac94",
     "semantic_hash": ""
   },
   "src-tauri/Cargo.toml": {
-    "mtime": 1796505435.7084303,
-    "seen": 1796546383.1438847,
-    "ast_hash": "d6ab814baa0adfe0984a97f939a0ca79",
+    "mtime": 1796556012.8622363,
+    "seen": 1796556215.4947622,
+    "ast_hash": "519520490d3a65b1994de655277cbd0a",
     "semantic_hash": ""
   },
   "src-tauri/build.rs": {
@@ -24,27 +24,27 @@
     "semantic_hash": ""
   },
   "src-tauri/capabilities/default.json": {
-    "mtime": 1796505313.3084493,
-    "seen": 1796546383.1438901,
-    "ast_hash": "d2b1ea61ac2075eb0d44587bf81ee127",
+    "mtime": 1796556202.062058,
+    "seen": 1796556215.4947689,
+    "ast_hash": "fea2c09b116a57d28360f14cc69d30fd",
     "semantic_hash": ""
   },
   "src-tauri/src/commands.rs": {
-    "mtime": 1796545051.2356148,
-    "seen": 1796546383.1438925,
-    "ast_hash": "52781432b13927ced5a6a49fe2c3c227",
+    "mtime": 1796556156.414377,
+    "seen": 1796556215.4947715,
+    "ast_hash": "c425129c6df22a47a3b610d4f9c6798e",
     "semantic_hash": ""
   },
   "src-tauri/src/error.rs": {
-    "mtime": 1796505398.5026205,
-    "seen": 1796546383.1438947,
-    "ast_hash": "b7e121c1c14a9e4ff82e517686b69248",
+    "mtime": 1796556135.3190181,
+    "seen": 1796556215.4947886,
+    "ast_hash": "8c40d681c0c95b81f44eb3a67f7b33d4",
     "semantic_hash": ""
   },
   "src-tauri/src/lib.rs": {
-    "mtime": 1796545059.5076883,
-    "seen": 1796546383.1438968,
-    "ast_hash": "fca7d652b354a4dec638961118ef416d",
+    "mtime": 1796556156.4163768,
+    "seen": 1796556215.4947906,
+    "ast_hash": "e6a1c8502e3639c8cc5ff30f310cdefb",
     "semantic_hash": ""
   },
   "src-tauri/src/main.rs": {
@@ -66,15 +66,15 @@
     "semantic_hash": ""
   },
   "src/api.ts": {
-    "mtime": 1796544807.8741298,
-    "seen": 1796546383.1439059,
-    "ast_hash": "79a75624602718ba572702bba2fcefc2",
+    "mtime": 1796556089.315376,
+    "seen": 1796556215.4948103,
+    "ast_hash": "bdb6a4f8c3a6761297ddbb35192469f8",
     "semantic_hash": ""
   },
   "src/api/types.ts": {
-    "mtime": 1796506051.7207792,
-    "seen": 1796546383.1439078,
-    "ast_hash": "dff7c9ab94934505e3dbf98b15afbe58",
+    "mtime": 1796556083.7332928,
+    "seen": 1796556215.4948123,
+    "ast_hash": "98816e9357ad65a7d999236a80ba832f",
     "semantic_hash": ""
   },
   "src/components/AppShell.tsx": {
@@ -311,10 +311,112 @@
     "ast_hash": "d07d64dd4e09797a7d2bf1c5df878162",
     "semantic_hash": ""
   },
+  "examples/routes/invoices.json": {
+    "mtime": 1796556100.6905458,
+    "seen": 1796556215.4947536,
+    "ast_hash": "21e85654a76219ee9c3da155a2454703",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/checkpoint.rs": {
+    "mtime": 1796556156.415377,
+    "seen": 1796556215.4947739,
+    "ast_hash": "4e7dc1297559a44c9f465fa9c947ae6d",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/mod.rs": {
+    "mtime": 1796556156.415377,
+    "seen": 1796556215.494776,
+    "ast_hash": "524e6737f071a360e268394045b9caf8",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/route.rs": {
+    "mtime": 1796556117.7037995,
+    "seen": 1796556215.4947782,
+    "ast_hash": "37ba100bab2ae48b7bb41c9b496d4cec",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/settings.rs": {
+    "mtime": 1796556180.3947346,
+    "seen": 1796556215.4947796,
+    "ast_hash": "054d04a038907792b7e44a0de1ac2225",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/task.rs": {
+    "mtime": 1796556156.415377,
+    "seen": 1796556215.4947815,
+    "ast_hash": "d729d988e0cc07a64a066fe1275edd41",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/validation.rs": {
+    "mtime": 1796556177.866697,
+    "seen": 1796556215.4947832,
+    "ast_hash": "368f98e3a52bf36830ccf04fb0d5c678",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/watch_post.rs": {
+    "mtime": 1796556146.6065927,
+    "seen": 1796556215.494785,
+    "ast_hash": "ca3f6d8bade742af6b3eed22c05e526f",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/domain/workspace.rs": {
+    "mtime": 1796547454.0917995,
+    "seen": 1796556215.4947867,
+    "ast_hash": "e490039c64b6cdfdae8a9fe5c94fa2c7",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/persistence/atomic.rs": {
+    "mtime": 1796556038.4266174,
+    "seen": 1796556215.4947953,
+    "ast_hash": "4122a223a0cc72886a1277b1b226eed5",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/persistence/migration.rs": {
+    "mtime": 1796556156.417377,
+    "seen": 1796556215.494797,
+    "ast_hash": "fc7753de97155a7c7e17e4e038104e28",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/persistence/mod.rs": {
+    "mtime": 1796556156.417377,
+    "seen": 1796556215.4947987,
+    "ast_hash": "a648cf27d5b8ccc0e183c59f0fe31432",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/persistence/state_store.rs": {
+    "mtime": 1796556191.3608983,
+    "seen": 1796556215.4948,
+    "ast_hash": "9d5a3f9bdb5e689040ec830a3fbccf04",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/persistence/workspace.rs": {
+    "mtime": 1796556156.418377,
+    "seen": 1796556215.494802,
+    "ast_hash": "38082f10e7b8fd22e6c8dfe2b869128c",
+    "semantic_hash": ""
+  },
+  "src-tauri/src/runtime.rs": {
+    "mtime": 1796556042.9126842,
+    "seen": 1796556215.4948034,
+    "ast_hash": "cbf324eaeae5ee3ffa4d2f8b2bfac6ce",
+    "semantic_hash": ""
+  },
+  "src/store/workspace.ts": {
+    "mtime": 1796556098.2115088,
+    "seen": 1796556215.4948492,
+    "ast_hash": "2879840243073aa2b2285f29ed99a939",
+    "semantic_hash": ""
+  },
+  "AGENTS.md": {
+    "mtime": 1796551970.6477704,
+    "seen": 1796556215.4948654,
+    "ast_hash": "f5d89b07b04584df72e3f495ad7738ba",
+    "semantic_hash": ""
+  },
   "package-lock.json": {
-    "mtime": 1796505445.3613796,
-    "seen": 1796546383.1439862,
-    "ast_hash": "ac218583baa26536476673d4fb9da475",
+    "mtime": 1796547021.477242,
+    "seen": 1796556215.4949086,
+    "ast_hash": "61ab6c9e11bd5ab8e9911f83769399b7",
     "semantic_hash": ""
   }
 }

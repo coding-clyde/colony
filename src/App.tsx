@@ -1,11 +1,17 @@
 import { useEffect, useState } from "react";
 import { useAppStore } from "./store";
+import { useWorkspaceStore } from "./store/workspace";
 import { AppShell } from "./components/AppShell";
 import api from "./api";
 
 function App() {
   const state = useAppStore();
+  const loadWorkspace = useWorkspaceStore((store) => store.load);
   const [appInfo, setAppInfo] = useState<null | { productName: string; version: string }>(null);
+
+  useEffect(() => {
+    loadWorkspace();
+  }, [loadWorkspace]);
 
   useEffect(() => {
     const init = async () => {

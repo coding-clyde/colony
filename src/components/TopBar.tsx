@@ -2,11 +2,15 @@
  * TopBar - Barra superior con título, controles de tema y búsqueda
  */
 import { useAppStore } from "@/store";
+import { useWorkspaceStore } from "@/store/workspace";
 import { Button } from "./Button";
 
 export function TopBar() {
   const theme = useAppStore(state => state.theme);
   const toggleTheme = useAppStore(state => state.toggleTheme);
+  const workspace = useWorkspaceStore(state => state.workspace);
+  const routeCount = workspace?.routes.length ?? 0;
+  const watchPostCount = workspace?.watchPosts.length ?? 0;
 
   return (
     <header style={{
@@ -29,7 +33,8 @@ export function TopBar() {
           backgroundColor: "var(--border)",
         }} />
         <div style={{ fontSize: "var(--text-body-sm)", color: "var(--text-muted)" }}>
-          Route Editor
+          {routeCount} {routeCount === 1 ? "route" : "routes"} · {watchPostCount} watch{" "}
+          {watchPostCount === 1 ? "post" : "posts"}
         </div>
       </div>
 
